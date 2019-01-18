@@ -7,3 +7,4 @@
 * Her öğrenci ders seçimi sonrası o dersin kontenjanından 1 kişi dusulecektir.
 * Kontenjanı dolan dersler seçime kapatılacaktır.
 * Ders seçim ekranında o dersi secen öğrenciler gösterilebilir. (opsiyonel) (bu sayede öğrenci arkadaşları ile aynı dersi seçme imkanı yakalayabilir.)
+* Sistemden öğrenci, derslik ve öğretmen için ayrı  ayrı ders programı raporu alınacaktır.
